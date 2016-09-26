@@ -6,6 +6,10 @@ Let's visit the repository for our course material at <https://github.com/alpery
 
 [[muhammer1.png]]
 
+lower res:
+
+[[muhammer1_900px.png]]
+
 If you want to edit `chapter1.md` file, click on the filename and a preview of the file contents will be shown. When the icon on the right top corner ([[icon15.png]]) is clicked you'll start editing the document.
 
 [[muhammer2.png]]
