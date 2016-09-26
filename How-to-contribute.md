@@ -6,35 +6,44 @@ Let's visit the repository for our course material at <https://github.com/alpery
 
 [[muhammer1.png]]
 
-lower res:
-
-[[muhammer1_900px.png]]
-
 If you want to edit `chapter1.md` file, click on the filename and a preview of the file contents will be shown. When the icon on the right top corner ([[icon15.png]]) is clicked you'll start editing the document.
 
 [[muhammer2.png]]
 
 > Note: If the icon is grayed out it means you didn't confirm your github registration yet. Please check your email and then confirm your registration.
 
-Now, we are in editor mode, you can edit the contents.
+Now, we are in editor mode, you can edit the contents. As explained in blue notification box, you're not editing the original copy in author's repository. That repository is forked (aka cloned) for you and you're working on your own fork/clone.
 
 [[muhammer3.png]]
 
+If you would like to see if images, links are rendered correctly, you can click on "Preview Changes". 
+
+[[muhammer4.png]]
+
+If you're done with editing the document and happy with the preview of it, scroll down to the bottom of the page. It's time to save the changes that has just been done. It would be extremely helpful to add short title and description regarding the nature of the change. Please describe the changes you had made in a concise manner. After adding description, you can click on "Propose file change" button.
+
+[[muhammer5.png]]
+
+The next page will compare the author's version and your version line by line. And on top of the page you'll see a button named "Create pull request". If you create a pull request:
+- The original author will be notified about your changes
+- After reviewing your edits, the author can accept or reject your changes
+- If your changes are accepted then author's copy will now have your changes and you have just contributed to someone else's repo. Congratulations :clap: 
+
+[[muhammer6.png]]
+
+During pull request, you'll be asked to provide title and description(1). Usually these information are carried over from "Propose file change" form if you have provided any. The default entry is `Update filename` but that is not explanatory so it would be great if you can describe what you have done (if you haven't done so in previous step). When ready press "Create pull request" button (2).
+
+[[muhammer7.png]]
+
+Congratulations, you have made edits and asked original author to include them in his/her repo. The original author will review and compare your changes.
+
+## How to sync your fork
+
+
+
 ```
-3 – We have to choose “ ” symbol , then make any changes which we want. 
- Github forks the repository for our . In blue lines ,web site explain this situation.
-
-4 – We can see changes by clicking “  Preview Changes ”
  
-5 – We observed everything is okey and we want to finish editing and sending pull request. At the bottom of the page type a short, meaningful commit message that describes the change you made to the file.  Then we are clicking Propose file change. 
  
-6 – We can see changes between instructor repository and my repository. Then, we are creating pull request with clicking green button.
-
- 
-7 – We are typing a title and description for our  pull request. (1)
-Then click a Create pull request. (2)
- 
-
 We completed finishing. This is an open-source code system and anyone developing it. So we need to update our repository. 
 
 HOW CAN WE UPDATE OUR REPOSITORY  ?
