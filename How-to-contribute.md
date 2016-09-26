@@ -4,15 +4,17 @@ If you wish to edit a file in another user's repository, Github will automatical
 
 Let's visit the repository for our course material at <https://github.com/alperyilmaz/BYM4591-book>
 
-![image1]()
+[[muhammer1.png]]
 
 If you want to edit `chapter1.md` file, click on the filename and a preview of the file contents will be shown. When the icon on the right top corner ([[icon15.png]]) is clicked you'll start editing the document.
 
-![image2]()
+[[muhammer2.png]]
 
 > Note: If the icon is grayed out it means you didn't confirm your github registration yet. Please check your email and then confirm your registration.
 
 Now, we are in editor mode, you can edit the contents.
+
+[[muhammer3.png]]
 
 ```
 3 – We have to choose “ ” symbol , then make any changes which we want. 
