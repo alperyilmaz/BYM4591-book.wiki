@@ -71,33 +71,7 @@ After that you need to confirm the merge.
 
 [[muhammer13.png]]
 
-Now, your fork is up-do-date with instructor's repo and you can start making more edits.
+Now, your fork is up-do-date with instructor's repo and you can start making more edits. You should be feeling much better because you're contributing now instead of complaining ;)
 
-
-
-```
- 
- 
-We completed finishing. This is an open-source code system and anyone developing it. So we need to update our repository. 
-
-HOW CAN WE UPDATE OUR REPOSITORY  ?
-1 – We are opening our repository. Then we are clicking ‘Compare’ button.
- 
-
-2 – We are clicking ‘Switching the base’ 
-3 – We see the changers during the bottom of the page line. Then we are clicking ‘Create pull request’
-wsdsadadad
-4 – We are giving the pull request a title and maybe a description (1) then creaitng pull request (2).
- 
-
-
-
-5 – On the next page, we are scrolling to the bottom of the page and click “merge pull request.”
- 
-6 – Then, click the “confirm merge”. 
- 
-That’s all.
-
-```
 
 These instructions are put together by [muhammerelek](https://github.com/muhammerelek) and [bestebayar](https://github.com/bestebayar).
