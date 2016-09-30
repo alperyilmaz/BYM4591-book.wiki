@@ -2,6 +2,8 @@
 
 If you wish to edit a file in another user's repository, Github will automatically fork the repository for you and thereafter you'll be doing edits in your own copy.
 
+> **IMPORTANT** : If you're doing edits from KMB304 or KMB204 then Chrome browser is the only one compatible with operations below. IExplorer or Firefox have issues, so please use Chrome browser instead
+
 Let's visit the repository for our course material at <https://github.com/alperyilmaz/BYM4591-book>
 
 [[muhammer1.png]]
@@ -38,6 +40,38 @@ During pull request, you'll be asked to provide title and description(1). Usuall
 Congratulations, you have made edits and asked original author to include them in his/her repo. The original author will review and compare your changes.
 
 ## How to sync your fork
+
+Next time you would like to edit a file in instructor's repository, there's a synchronization problem you have to deal with. Since many students are contributing to the repository, you should be in sync with instructor's repository and start from most up-to-date version. There are two ways to achieve this, however both ways are cumbersome and not so straightforward:
+
+1. Delete your BYM4591-book fork and re-fork instructor's [BYM4591-book](https://github.com/alperyilmaz/BYM4591-book) repo and start editing that clone.
+
+2. You can sync your repo with latest version of instructor's repo as described below
+
+Please go to your BYM4591-book fork and click on "Compare" link
+
+[[muhammer8.png]]
+
+Since instructor's repo is ahead of your fork, the page will indicate that author's repo is up to date with your version. In order to make reciprocal comparison we need to switch the base
+
+[[muhammer9.png]]
+
+Now, you can see the changes/commits that are present in instructor's repo but not in your fork. This might sound complicated but you can create a pull request to your own repo in this step. :disappointed: 
+
+[[muhammer10.png]]
+
+In next page you can write down description(1) as "syncing with original repo" and click on "Create pull request" button(2).
+
+[[muhammer11.png]]
+
+On top of Github page, you'll notice that "Pull reqests" tab will increase the counter. That means someone (which is you) is requesting changes in your repo. When you click on that tab you'll see summary and information about the changes. You need to click on "Merge pull request".
+
+[[muhammer12.png]]
+
+After that you need to confirm the merge.
+
+[[muhammer13.png]]
+
+Now, your fork is up-do-date with instructor's repo and you can start making more edits.
 
 
 
