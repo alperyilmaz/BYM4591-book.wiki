@@ -1,1 +1,1 @@
-[YARBIS Page](http://yarbis.yildiz.edu.tr/alyilmaz/en/course/viewCourse/id/7095) for BYM4591 Lecture
+Please check [YARBIS Page](http://yarbis.yildiz.edu.tr/alyilmaz/en/course/viewCourse/id/7095) for BYM4591 course for latest announcements.
