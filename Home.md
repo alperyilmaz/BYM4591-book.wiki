@@ -1,3 +1,5 @@
 Welcome to the BYM4591-book wiki!
 
 The wiki is put together for students to contribute to lecture materials. Please familiarize yourself with [Markdown format](Adding-links,-images-and-codes) and then go through "[how to contribute](How-to-contribute)" instructions.
+
+The course materials prepared by your instructor might not be the best or complete form to deliver what had to be delivered. So, after using the course materials as a primer you are likely to search for more sources that would help you understand the topic better. This means, that source will help other students to understand to topic better and faster. So, wouldn't it be better if that source is included in course materials? That is what's expected from you: improve the contents so that other students can digest course related concepts faster.
