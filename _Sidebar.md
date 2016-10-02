@@ -1,1 +1,0 @@
-* [Course YARBIS Page](http://yarbis.yildiz.edu.tr/alyilmaz/en/course/viewCourse/id/7095)
