@@ -1,8 +1,8 @@
 The contents of the book is in Markdown format which is a very lightweight markup language while keeping the content readable. You can idea about Markdown format in following links:
 
-* [link1]()
-* [link2]()
-* [link3]()
+* [Manual to Markdown](https://zapier.com/blog/beginner-ultimate-guide-markdown/) by Zapier
+* [Markdown Cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
+* [Markdown Guide](https://help.ghost.org/hc/en-us/articles/224410728-Markdown-Guide) by [Ghost](https://ghost.org/)
 
 ## Adding links
 
