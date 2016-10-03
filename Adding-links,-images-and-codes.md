@@ -1,4 +1,4 @@
-The contents of the book is in Markdown format which is a very lightweight markup language while keeping the content readable. You can idea about Markdown format in following links:
+The contents of the book is in [Markdown format](https://en.wikipedia.org/wiki/Markdown) which is a very lightweight markup language while keeping the content readable. You can idea about Markdown format in following links:
 
 * [Manual to Markdown](https://zapier.com/blog/beginner-ultimate-guide-markdown/) by Zapier
 * [Markdown Cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
