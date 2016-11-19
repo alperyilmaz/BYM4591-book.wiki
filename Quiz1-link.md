@@ -1,1 +1,0 @@
-Here's the quiz1 [link](https://goo.gl/forms/hXNq7O6Wo1h3JsTX2)
